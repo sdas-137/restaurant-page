@@ -3,9 +3,9 @@ import "./stylesheets/styles.css";
 
 import loadHome from "./home.js";
 import loadMenu from "./menu.js";
+import loadContact  from "./contact.js";
 
-
-// Clear content on clicking navigation buttons
+// Function to clear content on clicking navigation buttons
 function clearContent() {
     const content = document.querySelector("#content");
     content.replaceChildren();
@@ -22,12 +22,13 @@ buttons.forEach(button => {
         case "home":
             button.addEventListener("click", loadHome);
             break;
-            
+
         case "menu":
             button.addEventListener("click", loadMenu);
             break;
         
         case "contact":
+            button.addEventListener("click", loadContact);
             break;
 
     }
