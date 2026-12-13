@@ -1,0 +1,1 @@
+steak.jpg: <a href="https://www.magnific.com/free-photo/plate-grilled-steak-meat-with-vegetables-white-background-photo-menu_27509562.htm#fromView=search&page=1&position=36&uuid=3d8b0057-3028-436d-8d13-0515bb863545&track=ais_hybrid&query=steak">Image by YuliiaKa on Magnific</a>
