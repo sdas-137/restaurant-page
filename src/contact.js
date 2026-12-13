@@ -17,7 +17,7 @@ export default () => {
         // Create name
         const contactName = document.createElement("h2");
         contactName.classList.add("contact-card-name");
-        contactName.textContent = `Name: ${name}`;
+        contactName.textContent = name;
 
         // Create phone
         const contactPhone = document.createElement("p");
